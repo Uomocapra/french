@@ -1,0 +1,99 @@
+1
+00:00:11,340 --> 00:00:12,780
+Comment vous appelez-vous ?
+您叫什么名字？
+
+2
+00:00:12,780 --> 00:00:13,980
+Je m'appelle Ahmed.
+我叫艾哈迈德。
+
+3
+00:00:14,380 --> 00:00:15,720
+Qu'est-ce que vous faites dans la vie ?
+您是做什么的？
+
+4
+00:00:15,720 --> 00:00:16,740
+Quel est votre métier ?
+您的职业是什么？
+
+5
+00:00:16,740 --> 00:00:17,660
+Je suis épicier.
+我开杂货店。
+
+6
+00:00:17,660 --> 00:00:19,380
+Et qu'est-ce que ça veut dire exactement ?
+具体是做什么的？
+
+7
+00:00:19,380 --> 00:00:21,920
+C'est vendre tout ce qui est produit alimentaire.
+就是卖各种食品。
+
+8
+00:00:22,780 --> 00:00:27,520
+C'est un magasin, comment dire ça, c'est un commerce de proximité.
+这是一家店，怎么说呢，就是家门口的小店。
+
+9
+00:00:27,980 --> 00:00:29,180
+Très bien.
+很好。
+
+10
+00:00:32,060 --> 00:00:34,960
+Et pouvez-vous me montrer quelques produits alimentaires, justement ?
+那您能给我看看几样食品吗？
+
+11
+00:00:34,960 --> 00:00:36,800
+– Bien sûr. – Qu'est-ce que vous avez là ?
+——当然。——这里有什么？
+
+12
+00:00:36,800 --> 00:00:44,640
+Alors, tout ce qu'on a là, c'est des boîtes de thon, des boîtes de conserve, des produits surgelés là-bas.
+这边是金枪鱼罐头和各种罐头，那边是冷冻食品。
+
+13
+00:00:44,840 --> 00:00:47,820
+Sinon, on a des boissons aussi, alcoolisées, non alcoolisées, bien sûr.
+另外也卖饮料，含酒精的、不含酒精的都有。
+
+14
+00:00:48,340 --> 00:00:48,900
+Très bien.
+很好。
+
+15
+00:00:48,900 --> 00:00:49,800
+Et de la bière.
+还有啤酒。
+
+16
+00:00:49,800 --> 00:00:52,180
+Et à l'extérieur, je vois quelque chose à l'extérieur, là.
+外面呢？我看到外面也摆着东西。
+
+17
+00:00:52,240 --> 00:00:53,720
+À l'extérieur, on a des légumes et fruits.
+外面是蔬菜和水果。
+
+18
+00:00:54,040 --> 00:00:55,240
+Les légumes et fruits.
+蔬菜和水果。
+
+19
+00:00:55,700 --> 00:00:56,760
+Eh bien, je vous remercie.
+好的，谢谢您。
+
+20
+00:00:56,760 --> 00:00:57,380
+Je vous en prie, monsieur.
+不客气，先生。

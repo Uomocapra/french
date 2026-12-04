@@ -1,0 +1,35 @@
+1
+00:00:43,810 --> 00:00:45,010
+Salut Nora.
+
+2
+00:00:45,150 --> 00:00:46,350
+Bonjour.
+
+3
+00:00:46,530 --> 00:00:47,730
+Où est-ce qu'on est ?
+
+4
+00:00:47,770 --> 00:00:48,970
+À la gare de Lyon.
+
+5
+00:00:49,090 --> 00:00:49,730
+Très bien.
+
+6
+00:00:49,730 --> 00:00:51,310
+Qu'est-ce que nous faisons à la gare de Lyon ?
+
+7
+00:00:51,490 --> 00:00:54,890
+On attend le train pour aller à Lyon, le TGV.
+
+8
+00:00:55,490 --> 00:00:56,910
+Et à quelle heure est-ce que le train passe ?
+
+9
+00:00:57,170 --> 00:00:58,230
+Il part à 14 h.

@@ -1,0 +1,19 @@
+1
+00:00:06,900 --> 00:00:10,460
+Bonjour, je m'appelle Franck Guilloteau.
+
+2
+00:00:10,680 --> 00:00:16,040
+Je suis français et je suis de Paris.
+
+3
+00:00:18,090 --> 00:00:21,050
+J'habite à Austin, au Texas.
+
+4
+00:00:21,630 --> 00:00:28,390
+J'ai 35 ans et je suis ingénieur.
+
+5
+00:00:30,960 --> 00:00:37,860
+J'aime faire du vélo, de la natation et de la mécanique.

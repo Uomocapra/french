@@ -1,0 +1,55 @@
+1
+00:00:00,140 --> 00:00:01,540
+Bonjour !
+
+2
+00:00:01,540 --> 00:00:03,140
+Comment vous appelez-vous ?
+
+3
+00:00:03,140 --> 00:00:04,380
+Je m'appelle Stéphanie Pellet.
+
+4
+00:00:05,220 --> 00:00:07,820
+Pellet. Pouvez-vous épeler Pellet, s'il vous plaît ?
+
+5
+00:00:07,820 --> 00:00:11,420
+Ça s'écrit P-E-deux L-E-T.
+
+6
+00:00:11,700 --> 00:00:12,800
+Très bien.
+
+7
+00:00:12,800 --> 00:00:14,340
+Alors, vous êtes d'où ?
+
+8
+00:00:14,340 --> 00:00:15,540
+Je suis de Lyon.
+
+9
+00:00:15,680 --> 00:00:17,420
+Ça se trouve au milieu de la France.
+
+10
+00:00:17,680 --> 00:00:20,260
+Pas très loin de l'Italie, pas très loin de la Suisse.
+
+11
+00:00:20,460 --> 00:00:21,340
+Très bien.
+
+12
+00:00:21,340 --> 00:00:23,440
+Et qu'est-ce que vous faites dans la vie ?
+
+13
+00:00:23,440 --> 00:00:25,780
+Je suis étudiante à l'Université du Texas.
+
+14
+00:00:26,460 --> 00:00:28,300
+J'étudie la linguistique appliquée.

@@ -1,0 +1,79 @@
+1
+00:00:11,340 --> 00:00:12,780
+Comment vous appelez-vous ?
+
+2
+00:00:12,780 --> 00:00:13,980
+Je m'appelle Ahmed.
+
+3
+00:00:14,380 --> 00:00:15,720
+Qu'est-ce que vous faites dans la vie ?
+
+4
+00:00:15,720 --> 00:00:16,740
+Quel est votre métier ?
+
+5
+00:00:16,740 --> 00:00:17,660
+Je suis épicier.
+
+6
+00:00:17,660 --> 00:00:19,380
+Et qu'est-ce que ça veut dire exactement ?
+
+7
+00:00:19,380 --> 00:00:21,920
+C'est vendre tout ce qui est produit alimentaire.
+
+8
+00:00:22,780 --> 00:00:27,520
+C'est un magasin, comment dire ça, c'est un commerce de proximité.
+
+9
+00:00:27,980 --> 00:00:29,180
+Très bien.
+
+10
+00:00:32,060 --> 00:00:34,960
+Et pouvez-vous me montrer quelques produits alimentaires, justement ?
+
+11
+00:00:34,960 --> 00:00:36,800
+– Bien sûr. – Qu'est-ce que vous avez là ?
+
+12
+00:00:36,800 --> 00:00:44,640
+Alors, tout ce qu'on a là, c'est des boîtes de thon, des boîtes de conserve, des produits surgelés là-bas.
+
+13
+00:00:44,840 --> 00:00:47,820
+Sinon, on a des boissons aussi, alcoolisées, non alcoolisées, bien sûr.
+
+14
+00:00:48,340 --> 00:00:48,900
+Très bien.
+
+15
+00:00:48,900 --> 00:00:49,800
+Et de la bière.
+
+16
+00:00:49,800 --> 00:00:52,180
+Et à l'extérieur, je vois quelque chose à l'extérieur, là.
+
+17
+00:00:52,240 --> 00:00:53,720
+À l'extérieur, on a des légumes et fruits.
+
+18
+00:00:54,040 --> 00:00:55,240
+Les légumes et fruits.
+
+19
+00:00:55,700 --> 00:00:56,760
+Eh bien, je vous remercie.
+
+20
+00:00:56,760 --> 00:00:57,380
+Je vous en prie, monsieur.

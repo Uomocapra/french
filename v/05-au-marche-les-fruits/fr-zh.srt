@@ -1,0 +1,9 @@
+1
+00:00:00,000 --> 00:00:13,160
+La banane, là c'est les pomélos, l'abricot, là c'est la pêche blanche, vous avez la nectarine,
+香蕉，这是西柚，杏子，这是白桃，还有油桃，
+
+2
+00:00:13,900 --> 00:00:23,700
+la pêche jaune, là c'est le melon charentais, après, bon, c'est la salade.
+黄桃，这是夏朗德甜瓜，再往后嘛，就是生菜了。
